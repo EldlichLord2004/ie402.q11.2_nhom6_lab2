@@ -63,15 +63,15 @@
         });
 		
 		const house = new Point({
-                x: 106.80084488537197,
-                y: 10.867532728640802,
-                z: 20.2,
+                x: 106.80368667256653,
+                y: 10.86972598637768,   
+                z: 26,
             })
 
 		Mesh.createFromGLTF(house, "./building.glb")
 			.then(function (geometry) {
-				geometry.scale(50, { origin: house })
-				geometry.rotate(0, 0, 300);
+				geometry.scale(3, { origin: house })
+				geometry.rotate(0, 0, -7);
 				const graphic = new Graphic({
 					geometry,
 					symbol: {
