@@ -21,4 +21,5 @@ Cao Trường Vũ | 22521686 | 22521686@gm.uit.edu.vn |
 
 ### Lab 2
 Công trình kiến trúc thực hiện: Toà nhà B Trường Đại học Công nghệ Thông tin 
+
 Công cụ sử dụng: SketchUp
